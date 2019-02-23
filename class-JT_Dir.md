@@ -14,7 +14,7 @@ This map contains all the config fields with a integer (32bit) value (should fut
 
 This map contains all the config fields with a boolean value.
 
-*) note: All they keynames are strings, and they are case sensitive. Although JCR6 will likely not bother, the prefix "__" is reserved for JCR6's internal functionality. Using that prefix can therefore risk future versions of JCR6 not being fully backward compatible. As long as you do not use that prefix, JCR6 files can contain loads of data there, the creator of that JCR6 could desire. The base libraries and utilities will for sure everything not prefixed with "__".
+*) note: All they keynames are strings, and they are case sensitive. Although JCR6 will likely not bother, the prefix "\_\_" is reserved for JCR6's internal functionality. Using that prefix can therefore risk future versions of JCR6 not being fully backward compatible. As long as you do not use that prefix, JCR6 files can contain loads of data there, the creator of that JCR6 could desire. The base libraries and utilities will for sure everything not prefixed with "\_\_".
 
 # std::map <std::string,std::string> Comments;
 
