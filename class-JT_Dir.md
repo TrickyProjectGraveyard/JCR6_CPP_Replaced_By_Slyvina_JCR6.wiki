@@ -6,22 +6,22 @@ I chose to load all that stuff into this class first in order to only having to 
 
 This contains all the config fields with a string value
 
-# std::map <std::string,int>         Config_int;
+# std::map \<std::string,int\> Config_int;
 
 This map contains all the config fields with a integer (32bit) value (should future programming styles change on this point, the data inside the JCR6 file may remain the same, however it has not yet been decided what will happen then).
 
-# std::map <std::string,bool>        Config_bool;
+# std::map \<std::string,bool\> Config_bool;
 
 This map contains all the config fields with a boolean value.
 
 *) note: All they keynames are strings, and they are case sensitive. Although JCR6 will likely not bother, the prefix "\_\_" is reserved for JCR6's internal functionality. Using that prefix can therefore risk future versions of JCR6 not being fully backward compatible. As long as you do not use that prefix, JCR6 files can contain loads of data there, the creator of that JCR6 could desire. The base libraries and utilities will for sure everything not prefixed with "\_\_".
 
-# std::map <std::string,std::string> Comments;
+# std::map \<std::string,std::string\> Comments;
 
 This map contains all comments added to a JCR file.
 
 
-# std::map <std::string,JT_Entry> &Entries();
+# std::map \<std::string,JT_Entry\> &Entries();
 
 Will return the reference to the map of all the entries. The reference on JT_Entry breaks the contents of an entry down further. In games, for which this function is primarily meant, this may not really be that useful, but for writing utilities (most of all listouts programs) this can be useful.
 
@@ -41,7 +41,7 @@ If you really need it you can get the data of an entry.
 
 Loads a kind of 'bankstream' to store an entry. Please note, this function automatically allocates just enough memory to store all contents of the entry as a whole, however when the variable you used to create the stream gets destroyed, that memory will be freed. Especially when you use this routine with non-pointer locals this can be an issue if the data is used over multiple functions, which I therefore recommend against. Either use a global a pointer, or keep all the actions you need to do with that bankstream class variable in one function. Or maybe even better, don't use it unless you know what you are doing.
 
-# std::vector<std::string> Lines(std::string entry);
+# std::vector\<std::string\> Lines(std::string entry);
 
 Creates a vector containing all the lines of an entry, assuming that it's a text file. Although this function will work on binary data, it's not recommended to use it there. This function has been setup to be compatible with both Unix and Windows EOLN settings.
 
