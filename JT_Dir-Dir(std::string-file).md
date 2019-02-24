@@ -1,0 +1,1 @@
+Reads the entire file table of a JCR6 file (or format of which a driver exists) and returns all the data in a JT_Dir class variable.
