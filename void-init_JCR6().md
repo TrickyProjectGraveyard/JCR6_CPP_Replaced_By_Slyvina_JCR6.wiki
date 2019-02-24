@@ -1,0 +1,1 @@
+Initializes everything C++ needs to properly use JCR6 files. JCR6 won't work properly without calling this function. This should always be called first before doing anything else.
