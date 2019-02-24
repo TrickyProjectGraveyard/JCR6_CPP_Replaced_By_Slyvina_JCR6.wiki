@@ -1,0 +1,2 @@
+Tries to recognize a file for being accessible by JCR6.
+By default JCR6 only supports its own native JCR6 format, however other formats can be supported as well as long as proper drivers exist for that (and are loaded). This function will return the name of that driver or return an empty string if the file is not recognized. Please note that when using jcr6::Dir(), you don't need this function (as the Dir() function calls it by itself), I only made this function public for debugging purposes, or for general file outlines ;)
