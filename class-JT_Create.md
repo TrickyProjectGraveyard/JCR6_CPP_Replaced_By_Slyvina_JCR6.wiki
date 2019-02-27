@@ -76,3 +76,7 @@ WARNING! Extraction utilities extracting all content of a JCR6 file will therefo
 
 (Note the CPP version will add an \_\_Alias boolean to the entry reference, but will for now ignore it as the other versions have no support for this yet, and are also written in languages that cause a bit of trouble on this department (where CPP to being lower level than them allows some sneaky ways around that problem).
 
+
+# Final note (and warning)
+
+JCR6 will not check if you created any entries before. So duplicate names will just lead to loss of data. The data is still written in the JCR6 file, but won't be accessible. So make sure all names are unique. Also JCR6 is case INSENSITIVE, so it does not distinguish upper case from lower case. It's all the same to JCR6.
