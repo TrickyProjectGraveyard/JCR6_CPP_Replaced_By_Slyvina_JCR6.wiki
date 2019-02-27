@@ -9,6 +9,7 @@ void LetsFake(){
     while (!er.eof()){
          cout << er.ReadLine() << '\n';
     }
+}
 ~~~
 
 Above is a kind of a dirty way to show how this class works. Technically it will just prevent the entry to be a file and provide some methods to read it accordingly.
