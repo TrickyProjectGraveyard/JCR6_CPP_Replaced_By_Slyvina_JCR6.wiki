@@ -5,7 +5,8 @@ void LetsFake(){
     using namespace jcr6;
     using namespace std;
     JT_Dir jd = Dir("myJCR.jcr");
-    JT_EntryReader er = jd.Open("MyEntry.txt");
+    JT_EntryReader er 
+    jd.B("MyEntry.txt",er);
     while (!er.eof()){
          cout << er.ReadLine() << '\n';
     }
