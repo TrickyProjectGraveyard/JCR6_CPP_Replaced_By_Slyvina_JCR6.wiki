@@ -48,3 +48,9 @@ Creates a vector containing all the lines of an entry, assuming that it's a text
 # std::string String(std::string entry);
 
 Loads the entire content of an entry as a string. If you are not sure about how to use B() properly, maybe this is the safer ride. ;)
+
+# void B(std::string entry,JT_EntryReader &data);
+
+Reads an entire entry and stores it into a JT_EntryReader variable.
+
+(The name of this method has a bit to do with the history of JCR where JCR_B() in the BlitzMax language was used to store the contents of a JCR file into a 'Bank' variable (which is what the B stood for), and the name remained ever since).
